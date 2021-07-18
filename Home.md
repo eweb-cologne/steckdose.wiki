@@ -11,7 +11,7 @@
 
 
 ### Konstanten
-`
+```
 # Relais K1
 K1_PIN = 
 K1_ON = HIGH
@@ -22,4 +22,4 @@ P1_PIN =
 P1_ON = HIGH
 P1_OFF = LOW
 
-`
+```
