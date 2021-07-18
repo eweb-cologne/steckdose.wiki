@@ -11,11 +11,11 @@
 # Relais K1
 #define K1_PIN = 
 #define K1_ON = HIGH
-K1_OFF = LOW
+#define K1_OFF = LOW
 
 # Leuchtmelder P1
-P1_PIN = 
-P1_ON = HIGH
-P1_OFF = LOW
+#define P1_PIN = 
+#define P1_ON = HIGH
+#define P1_OFF = LOW
 
 ```
