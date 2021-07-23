@@ -3,7 +3,7 @@
 **Eine Steckdose soll mit einem ESP geschaltet werden.**
 
 
-## Variante Wemos D1 Mini
+* [[Variante Wemos D1 Mini]]
 
 
 ### Konstanten
