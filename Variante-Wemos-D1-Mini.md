@@ -4,6 +4,11 @@
 
 Werkzeuge → ESP8266 Boards → LOLIN(WeMos) D1 R1
 
-## Test
+## Port
+
+Werkzeuge → Port
+
+## WiFi-Scan als "Hello-Worls-Ersatz"
 
 Datei → Beispiele → ESP8266WiFi → WiFiScan
+
