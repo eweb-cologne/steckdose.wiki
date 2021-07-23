@@ -2,6 +2,7 @@
 
 **Eine Steckdose soll mit einem ESP geschaltet werden.**
 
+*[[IDE-Einstellungen]]
 
 * [[Variante Wemos D1 Mini]]
 
