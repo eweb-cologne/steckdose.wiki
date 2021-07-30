@@ -6,4 +6,10 @@
 1. sudo apt update
 1. sudo apt upgrade
 1. sudo apt autoremove
+1. /home/arduino/.arduino gelöscht
+1. /home/arduino/Downloads/arduino-1.8.15-linux32.tar.xz entpackt
+1. cd /home/arduino/Downloads/arduino-1.8.15
+1. sudo arduino-linux-setup.sh
+1. 
+1. 
 
