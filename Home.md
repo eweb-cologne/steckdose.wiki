@@ -2,6 +2,8 @@
 
 **Eine Steckdose soll mit einem ESP geschaltet werden.**
 
+*[[Labortagebuch]]
+
 *[[IDE-Einstellungen]]
 
 * [[Variante Wemos D1 Mini]]
